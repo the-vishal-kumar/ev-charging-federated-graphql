@@ -37,7 +37,9 @@ FROM ${NODE_IMAGE} AS runtime
 ENV NODE_ENV=production
 # The services never run npm, so drop it (and its bundled dependencies, the
 # source of the base image's CVE findings) together with corepack and yarn.
-RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+# Debian security fixes land before the next node image tag does, so take them here.
+RUN apt-get update && apt-get upgrade -y --no-install-recommends && rm -rf /var/lib/apt/lists/* \
+ && rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
       /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack \
       /opt/yarn-* /usr/local/bin/yarn /usr/local/bin/yarnpkg
 WORKDIR /app
