@@ -260,3 +260,7 @@ Author: [Vishal Kumar](https://www.linkedin.com/in/the-vishal-kumar/)
 [MongoDB]: https://mongodb.com/
 [Open Charge Map API]: https://openchargemap.org/site/develop/api#/operations/get-poi
 [Countries of the World]: https://web.archive.org/web/20150319012353/http://opengeocode.org/cude/download.php?file=/home/fashions/public_html/opengeocode.org/download/cow.txt
+
+## About
+
+Created and maintained by [Vishal Kumar](https://thevishalkumar.com). I write about engineering at [funGyaan](https://fungyaan.com).
